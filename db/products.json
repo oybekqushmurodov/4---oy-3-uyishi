@@ -1,0 +1,82 @@
+[
+    {
+        "id": 1,
+        "products_name": "Acer",
+        "createdAt": "12/28/2025, 8:59:41 PM",
+        "category_id": 1,
+        "count": 1,
+        "price": "300",
+        "updatedAt": "12/28/2025, 9:02:22 PM"
+    },
+    {
+        "id": 2,
+        "products_name": "Asus",
+        "createdAt": "12/28/2025, 9:18:35 PM",
+        "category_id": 1,
+        "count": 3
+    },
+    {
+        "id": 3,
+        "products_name": "HP",
+        "createdAt": "12/28/2025, 9:22:27 PM",
+        "category_id": 1,
+        "count": 1
+    },
+    {
+        "id": 4,
+        "products_name": "Macbook",
+        "createdAt": "12/28/2025, 9:22:41 PM",
+        "category_id": 1,
+        "count": 1
+    },
+    {
+        "id": 5,
+        "products_name": "Lenova",
+        "createdAt": "12/28/2025, 9:22:51 PM",
+        "category_id": 1,
+        "count": 1
+    },
+    {
+        "id": 6,
+        "products_name": "msi",
+        "createdAt": "12/28/2025, 9:23:17 PM",
+        "category_id": 1,
+        "count": 1
+    },
+    {},
+    {
+        "id": null,
+        "products_name": "Ipad",
+        "createdAt": "12/28/2025, 9:24:14 PM",
+        "category_id": 3,
+        "count": 1
+    },
+    {
+        "id": 1,
+        "products_name": "Redmi",
+        "createdAt": "12/28/2025, 9:24:19 PM",
+        "category_id": 3,
+        "count": 2
+    },
+    {
+        "id": 2,
+        "products_name": "GalaxyTab",
+        "createdAt": "12/28/2025, 9:24:28 PM",
+        "category_id": 3,
+        "count": 1
+    },
+    {
+        "id": 3,
+        "products_name": "SamsungGalax",
+        "createdAt": "12/28/2025, 9:24:41 PM",
+        "category_id": 2,
+        "count": 1
+    },
+    {
+        "id": 4,
+        "products_name": "iPhone",
+        "createdAt": "12/28/2025, 9:24:51 PM",
+        "category_id": 2,
+        "count": 1
+    }
+]

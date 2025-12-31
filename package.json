@@ -1,0 +1,16 @@
+{
+  "name": "lesson-3",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "addCategory": "node ./category/addCategory.js",
+    "getCategory": "node ./category/getCategory.js",
+    "addProducts": " node ./product/addProduct.js",
+    "getProducts": " node ./product/getProducts.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
